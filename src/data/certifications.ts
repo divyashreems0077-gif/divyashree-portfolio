@@ -3,32 +3,29 @@ export interface Certification {
   title: string;
   issuer: string;
   focus: string;
-  /**
-   * Replace imageUrl with a scanned certificate image path later if desired.
-   */
   imageUrl: string;
   imageAlt: string;
-  /**
-   * Add a verified credential URL later when available.
-   */
+  certificateUrl: string;
   credentialUrl?: string;
 }
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    id: 'idm-python',
-    title: 'Python',
-    issuer: 'IDM',
-    focus: 'Core Python programming syntax, logic building, and problem-solving fundamentals.',
-    imageUrl: '/src/assets/images/cert_python_idm_1795950541976.jpg',
-    imageAlt: 'Python certification emblem for IDM credential',
+    id: 'udemy-dsa-python',
+    title: 'The Complete Data Structures and Algorithms Course in Python',
+    issuer: 'Udemy',
+    focus: 'Data structures, algorithms, and Python problem-solving.',
+    imageUrl: '/src/assets/images/cert_dsa_udemy_1795950541929.jpg',
+    imageAlt: 'Udemy certificate preview',
+    certificateUrl: '/certificates/udmey%20certificate.pdf',
   },
   {
-    id: 'udemy-dsa-python',
-    title: 'Programming, Data Structures and Algorithms Using Python',
-    issuer: 'Udemy',
-    focus: 'Structured algorithmic thinking, data structures implementation, and Python problem solving.',
-    imageUrl: '/src/assets/images/cert_dsa_udemy_1795950541929.jpg',
-    imageAlt: 'Data Structures and Algorithms in Python visual representation',
+    id: 'ibm-python',
+    title: 'Python and Data Science Certifications',
+    issuer: 'IBM SkillsBuild',
+    focus: 'Python 101 for Data Science, Data Analysis with Python, and Data Visualization with Python.',
+    imageUrl: '/src/assets/images/cert_python_idm_1795950541976.jpg',
+    imageAlt: 'IBM certificates preview',
+    certificateUrl: '/certificates/IBM%20%20Certificates.pdf',
   },
 ];
