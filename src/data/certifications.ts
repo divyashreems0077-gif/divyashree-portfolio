@@ -1,3 +1,4 @@
+
 export interface Certification {
   id: string;
   title: string;
@@ -15,8 +16,8 @@ export const CERTIFICATIONS: Certification[] = [
     title: 'The Complete Data Structures and Algorithms Course in Python',
     issuer: 'Udemy',
     focus: 'Data structures, algorithms, and Python problem-solving.',
-    imageUrl: '/src/assets/images/cert_dsa_udemy_1795950541929.jpg',
-    imageAlt: 'Udemy certificate preview',
+    imageUrl: '/logos/udemy.svg',
+    imageAlt: 'Udemy logo',
     certificateUrl: '/certificates/udmey%20certificate.pdf',
   },
   {
@@ -24,8 +25,8 @@ export const CERTIFICATIONS: Certification[] = [
     title: 'Python and Data Science Certifications',
     issuer: 'IBM SkillsBuild',
     focus: 'Python 101 for Data Science, Data Analysis with Python, and Data Visualization with Python.',
-    imageUrl: '/src/assets/images/cert_python_idm_1795950541976.jpg',
-    imageAlt: 'IBM certificates preview',
+    imageUrl: '/logos/ibm.svg',
+    imageAlt: 'IBM SkillsBuild logo',
     certificateUrl: '/certificates/IBM%20%20Certificates.pdf',
   },
 ];

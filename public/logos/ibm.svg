@@ -1,0 +1,7 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" rx="40" fill="#eef5ff"/>
+  <text x="600" y="440" text-anchor="middle" font-family="Georgia,serif" font-size="260" font-weight="bold" fill="#1261a0">IBM</text>
+  <path d="M350 480 H850 M350 510 H850 M350 540 H850" stroke="#eef5ff" stroke-width="12"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" fill="#1261a0">SKILLSBUILD</text>
+</svg>
